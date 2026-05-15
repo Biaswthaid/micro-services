@@ -50,22 +50,22 @@ ecommerce-microservices/
 
 ## 服务端口规划
 
-| 服务名称 | 端口 | 说明 |
-|---------|------|------|
-| gateway-service | 8080 | API网关 |
-| user-service | 8081 | 用户服务 |
-| product-service | 8082 | 商品服务 |
-| inventory-service | 8083 | 库存服务 |
-| cart-service | 8084 | 购物车服务 |
-| order-service | 8085 | 订单服务 |
-| payment-service | 8086 | 支付服务 |
-| promotion-service | 8087 | 营销服务 |
-| logistics-service | 8088 | 物流服务 |
-| review-service | 8089 | 评价服务 |
-| nacos | 8848 | 注册中心/配置中心 |
+| 服务名称                | 端口    | 说明           |
+|---------------------|-------|--------------|
+| gateway-service     | 8080  | API网关        |
+| user-service        | 8081  | 用户服务         |
+| product-service     | 8082  | 商品服务         |
+| inventory-service   | 8083  | 库存服务         |
+| cart-service        | 8084  | 购物车服务        |
+| order-service       | 8085  | 订单服务         |
+| payment-service     | 8086  | 支付服务         |
+| promotion-service   | 8087  | 营销服务         |
+| logistics-service   | 8088  | 物流服务         |
+| review-service      | 8089  | 评价服务         |
+| nacos               | 8848  | 注册中心/配置中心    |
 | rabbitmq-management | 15672 | RabbitMQ管理界面 |
-| redis | 6379 | Redis缓存 |
-| mysql | 3306 | MySQL数据库 |
+| redis               | 6379  | Redis缓存      |
+| mysql               | 3306  | MySQL数据库     |
 
 ## 快速开始
 

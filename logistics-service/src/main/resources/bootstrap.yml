@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: logistics-service
+  cloud:
+    nacos:
+      discovery:
+        server-addr: nacos:8848
+      config:
+        server-addr: nacos:8848
+        file-extension: yml

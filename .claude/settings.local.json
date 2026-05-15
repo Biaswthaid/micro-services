@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(project-explorer)",
+      "Bash(mkdir -p cart-service/src/main/java/com/ecommerce/cart/domain/entity cart-service/src/main/java/com/ecommerce/cart/repository cart-service/src/main/java/com/ecommerce/cart/service cart-service/src/main/java/com/ecommerce/cart/controller cart-service/src/main/java/com/ecommerce/cart/dto cart-service/src/main/java/com/ecommerce/cart/config)",
+      "Bash(mkdir -p order-service/src/main/java/com/ecommerce/order/domain/entity order-service/src/main/java/com/ecommerce/order/repository order-service/src/main/java/com/ecommerce/order/service order-service/src/main/java/com/ecommerce/order/controller order-service/src/main/java/com/ecommerce/order/dto order-service/src/main/java/com/ecommerce/order/constant)",
+      "Bash(mkdir -p inventory-service/src/main/java/com/ecommerce/inventory/domain/entity inventory-service/src/main/java/com/ecommerce/inventory/repository inventory-service/src/main/java/com/ecommerce/inventory/service inventory-service/src/main/java/com/ecommerce/inventory/controller inventory-service/src/main/java/com/ecommerce/inventory/config)",
+      "Bash(mkdir -p payment-service/src/main/java/com/ecommerce/payment/domain/entity payment-service/src/main/java/com/ecommerce/payment/repository payment-service/src/main/java/com/ecommerce/payment/service payment-service/src/main/java/com/ecommerce/payment/controller payment-service/src/main/java/com/ecommerce/payment/config)",
+      "Bash(mkdir -p logistics-service/src/main/java/com/ecommerce/logistics/domain/entity logistics-service/src/main/java/com/ecommerce/logistics/repository logistics-service/src/main/java/com/ecommerce/logistics/service logistics-service/src/main/java/com/ecommerce/logistics/controller logistics-service/src/main/java/com/ecommerce/logistics/constant)",
+      "Bash(mkdir -p review-service/src/main/java/com/ecommerce/review/domain/entity review-service/src/main/java/com/ecommerce/review/repository review-service/src/main/java/com/ecommerce/review/service review-service/src/main/java/com/ecommerce/review/controller)"
+    ]
+  }
+}

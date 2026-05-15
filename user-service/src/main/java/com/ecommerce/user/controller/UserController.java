@@ -1,66 +1,46 @@
 package com.ecommerce.user.controller;
 
 import com.ecommerce.common.core.result.Result;
-import com.ecommerce.user.dto.LoginRequest;
-import com.ecommerce.user.dto.LoginResponse;
-import com.ecommerce.user.dto.RegisterRequest;
-import com.ecommerce.user.entity.User;
+import com.ecommerce.user.domain.entity.UserAddress;
+import com.ecommerce.user.dto.*;
 import com.ecommerce.user.service.UserService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
 
-/**
- * 用户控制器
- */
+import java.util.List;
+
 @RestController
-@RequestMapping("/api/user")
+@RequestMapping("/users")
 @RequiredArgsConstructor
 public class UserController {
-    
+
     private final UserService userService;
-    
-    /**
-     * 用户注册
-     */
+
     @PostMapping("/register")
-    public Result<Long> register(@Valid @RequestBody RegisterRequest request) {
-        Long userId = userService.register(request);
-        return Result.success("注册成功", userId);
+    public Result<Long> register(@Valid @RequestBody UserRegistrationRequest request) {
+        return Result.success(userService.register(request));
     }
-    
-    /**
-     * 用户登录
-     */
+
     @PostMapping("/login")
-    public Result<LoginResponse> login(@Valid @RequestBody LoginRequest request) {
-        LoginResponse response = userService.login(request);
-        return Result.success("登录成功", response);
+    public Result<LoginResponse> login(@Valid @RequestBody UserLoginRequest request) {
+        return Result.success(userService.login(request));
     }
-    
-    /**
-     * 获取用户信息
-     */
-    @GetMapping("/{userId}")
-    public Result<User> getUserInfo(@PathVariable Long userId) {
-        User user = userService.getUserById(userId);
-        return Result.success(user);
+
+    @GetMapping("/{userId}/addresses")
+    public Result<List<UserAddress>> getAddresses(@PathVariable Long userId) {
+        return Result.success(userService.getAddresses(userId));
     }
-    
-    /**
-     * 更新用户信息
-     */
-    @PutMapping("/update")
-    public Result<Void> updateUserInfo(@RequestBody User user) {
-        userService.updateUserInfo(user);
-        return Result.success("更新成功", null);
+
+    @PostMapping("/{userId}/addresses")
+    public Result<Void> addAddress(@PathVariable Long userId, @RequestBody UserAddress address) {
+        userService.addAddress(userId, address);
+        return Result.success();
     }
-    
-    /**
-     * 健康检查
-     */
-    @GetMapping("/health")
-    public Result<String> health() {
-        return Result.success("user-service is running", null);
+
+    @PutMapping("/addresses/{addressId}/default")
+    public Result<Void> setDefaultAddress(@PathVariable Long addressId) {
+        userService.setDefaultAddress(addressId);
+        return Result.success();
     }
 }
